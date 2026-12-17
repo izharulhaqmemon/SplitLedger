@@ -4,7 +4,7 @@ A backend service for splitting group expenses and settling debts, built with **
 It goes beyond CRUD: exact-to-the-paisa split math, idempotent writes, an append-only ledger and a smart settle-up planner.
 
 
-> DecodeLabs Full Stack Internship, Project 2: Backend API Development.
+> DecodeLabs Full Stack Internship, Project Backend API Development.
 
 ## Run it (2 minutes)
 
