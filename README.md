@@ -1,7 +1,8 @@
-# SplitLedger API
+# SplitLedger
 
-A backend REST API for splitting group expenses and settling debts, built with **Java 17 + Spring Boot 3**.
+A backend service for splitting group expenses and settling debts, built with **Java 17 + Spring Boot 3**.
 It goes beyond CRUD: exact-to-the-paisa split math, idempotent writes, an append-only ledger and a smart settle-up planner.
+
 
 > DecodeLabs Full Stack Internship, Project 2: Backend API Development.
 
